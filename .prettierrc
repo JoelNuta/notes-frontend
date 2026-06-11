@@ -1,0 +1,50 @@
+{
+  "trailingComma": "es5",
+  "useTabs": true,
+  "tabWidth": 4,
+  "semi": false,
+  "singleQuote": true,
+  "singleAttributePerLine": false,
+  "printWidth": 110,
+  "bracketSpacing": true,
+  "jsxSingleQuote": true,
+  "objectWrap": "preserve",
+  "arrowParens": "avoid",
+  "endOfLine": "lf",
+  "cursorOffset": -1,
+  "checkIgnorePragma": true,
+  "overrides": [
+    {
+      "files": ["*.css", "*.json", "*.jsonc", "*.yaml"],
+      "options": {
+        "tabWidth": 2
+      }
+    },
+    {
+      "files": ["*.http"],
+      "options": {
+        "endOfLine": "lf"
+      }
+    },
+    {
+      "files": ["*.jsonc"],
+      "options": {
+        "useTabs": false,
+        "trailingComma": "none"
+      }
+    }
+  ],
+  "bracketSameLine": false,
+  "experimentalTernaries": false,
+  "embeddedLanguageFormatting": "auto",
+  "experimentalOperatorPosition": "end",
+  "filepath": "",
+  "htmlWhitespaceSensitivity": "css",
+  "insertPragma": false,
+  "plugins": [],
+  "proseWrap": "preserve",
+  "quoteProps": "as-needed",
+  "rangeStart": 0,
+  "requirePragma": false,
+  "vueIndentScriptAndStyle": false
+}
