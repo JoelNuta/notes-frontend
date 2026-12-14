@@ -6,7 +6,7 @@ import type { Note } from '../api/types'
 import { useAuth } from '../context/useAuth'
 
 export function NotesPage() {
-	const { isAuthenticated } = useAuth()
+	const { isAuthenticated, user } = useAuth()
 	const [notes, setNotes] = useState<Note[] | null>(null)
 	const [error, setError] = useState<string | null>(null)
 	const [showForm, setShowForm] = useState(false)
@@ -134,7 +134,7 @@ export function NotesPage() {
 									{note.author && <span>by {note.author.name}</span>}
 								</div>
 							</div>
-							{isAuthenticated && (
+							{isAuthenticated && user?.id === note.authorId && (
 								<button
 									type='button'
 									className='btn btn-danger btn-sm'

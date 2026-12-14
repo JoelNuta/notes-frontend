@@ -8,7 +8,7 @@ import { useAuth } from '../context/useAuth'
 export function NoteDetailPage() {
 	const { id } = useParams<{ id: string }>()
 	const navigate = useNavigate()
-	const { isAuthenticated } = useAuth()
+	const { isAuthenticated, user } = useAuth()
 	const [note, setNote] = useState<Note | null>(null)
 	const [fetchKey, setFetchKey] = useState<string | null>(null)
 	const [error, setError] = useState<string | null>(null)
@@ -122,7 +122,7 @@ export function NoteDetailPage() {
 					<header className='detail-header'>
 						<h1>{note.title}</h1>
 						<div className='detail-actions'>
-							{isAuthenticated && (
+							{isAuthenticated && user?.id === note.authorId && (
 								<>
 									<button
 										type='button'

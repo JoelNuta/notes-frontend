@@ -20,7 +20,11 @@ export function Navbar() {
 			<div className='navbar-auth'>
 				{isAuthenticated ? (
 					<>
-						{user && <span className='navbar-user'>{user.name}</span>}
+						{user && (
+							<NavLink to={`/users/${user.id}`} className='navbar-user'>
+								{user.name}
+							</NavLink>
+						)}
 						<button type='button' className='btn btn-ghost' onClick={logout}>
 							Log out
 						</button>
